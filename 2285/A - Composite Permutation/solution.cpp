@@ -1,22 +1,36 @@
 #include <bits/stdc++.h>
 using namespace std;
+#include <ext/pb_ds/assoc_container.hpp>
+#include <ext/pb_ds/tree_policy.hpp>
+typedef __gnu_pbds::tree<int,__gnu_pbds::null_type,less<int>,__gnu_pbds::rb_tree_tag,__gnu_pbds::tree_order_statistics_node_update> ordered_set;
  
-void solve() {
-    int n;
-    cin >> n;
-    if (n < 4) cout << "-1
-";
-    else {
-        cout << "4 3 2 1";
-        for (int i = 5; i <= n; i++) cout << ' ' << i;
-        cout << '
-';
+#define MOD 998244353
+#define bit_count __builtin_popcountll
+#define Atiksh ios_base::sync_with_stdio(false);cin.tie(NULL);
+ 
+void solve(){
+int n;
+cin>>n;
+if(n<=3)cout<<-1<<endl;
+else
+{
+ 
+    for(int i=1;i<=n;i++){
+        if(i==1 || i==4 )
+        cout<<(i^5)<<" ";
+        else
+    cout<<i<<" ";
     }
+    cout<<endl;
 }
  
-signed main() {
-    cin.tie(0)->sync_with_stdio(0);
-    int t = 1;
-    cin >> t;
-    while (t--) solve();
+ 
+}
+ 
+int main(){
+    Atiksh
+    int t;
+    cin>>t;
+    while(t--)solve();
+    return 0;
 }
